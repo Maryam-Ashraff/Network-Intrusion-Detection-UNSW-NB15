@@ -1,0 +1,37 @@
+# --- Generated datasets / model artifacts (recreated when the notebook runs) ---
+train_clean.csv
+test_clean.csv
+final_binary_comparison.csv
+final_multiclass_comparison.csv
+final_binary_comparison_strict.csv
+final_multiclass_comparison_strict.csv
+*.joblib
+models/
+xai_outputs/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# --- Secrets / environment ---
+.env
+.env.*
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# NOTE: The raw dataset files UNSW_NB15_training-set.csv and
+# UNSW_NB15_testing-set.csv are intentionally tracked (not ignored).
